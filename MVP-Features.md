@@ -17,6 +17,7 @@
 
 ## 4. Following & Photo Feed
   * User can follow other users.
+  * User can unfollow other users.
   * User can view the list of users they are following.
   * User can view the list of users that follow the user.
   * User can browse the posts of users they follow.
