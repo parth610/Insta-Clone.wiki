@@ -63,7 +63,24 @@ If users do not have an account nor do they want to create an account, users can
             * So that if I posted the wrong Image, or if I no longer want to share that Image publicly, I can easily remove it from the app.
 
 # Comments
+## Post Comments (CREATE)
+
+## View Comments (READ)
+
+## Edit Comments (UPDATE)
+
+## Remove Comments (DELETE)
 
 # Likes
+## Post Likes (CREATE)
+
+## View Likes (READ)
+
+## Remove Likes (DELETE)
 
 # Following / Photo Feed
+## Follow Users (CREATE)
+
+## View Followers/Following (READ)
+
+## Unfollow Users (DELETE)
