@@ -33,6 +33,34 @@ If users do not have an account nor do they want to create an account, users can
  - We will have the option to sign as a demo user, in both the sign up page and the sign in page
 
 # Images
+## Post Images (CREATE)
+* As a logged in user, I want to be able to post new Images.
+    * When I'm on the `/upload` page:
+        * I can upload and submit a new Image with a caption.
+            * So that I can share my experiences and thoughts with the world.
+
+## View Images (READ)
+* As a logged in user, I want to be able to view a feed of recent Images posted.
+    * When I'm on the `/images` page:
+        * I can view a feed of the 20 most recent images posted.
+            * So that my friends and I can see what we're up to and comment on each other's experiences.
+
+* As a logged in user, I want to be able to view a single Image and its associated Comments and Likes.
+    * When I'm on the `/images/:id` page:
+        * I can view the single Image, along with the Comments and Likes specific to that Image.
+            * So that I can read users' thoughts on a given Image, add a Comment of my own, or share my appreciation with a Like.
+
+## Edit Images (UPDATE)
+* As a logged in user, I want to be able to edit my Image captions by clicking an Edit button associated with the Image, if I was the user to upload the Image.
+    * When I'm on the `/images/:id` page:
+        * I can click "Edit" to make permanent changes to captions on Images I have posted.
+            * So that I can fix any errors in my captions, or change my thoughts.
+
+## Remove Images (DELETE)
+* As a logged in user, I want to be able to delete my Images by clicking a Delete button associated with the Image, if I was the user to upload the Image.
+    * When I'm on the `/images/:id` page:
+        * I can click "Delete" to permanently delete an Image I have posted.
+            * So that if I posted the wrong Image, or if I no longer want to share that Image publicly, I can easily remove it from the app.
 
 # Comments
 
