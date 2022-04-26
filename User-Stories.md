@@ -1,6 +1,6 @@
 # Landing page 
 Prior to signing in, this will be the page users will see 
- - Users that aren't signed in will be able to see the landing page, which contains: log in form, a link to the sign-in form, as well as button to sign in as a dmeo user
+ - Users that aren't signed in will be able to see the landing page, which displays a log in form, and a button/link to the sign-in form/
  - Users that are not signed in will not have access to the features of the app (?) 
  - Alternatively, signed in users will have access to all the functionalities of the site 
 
@@ -14,6 +14,8 @@ Signed in users will have access to app's functionalities
  - When users click on log-in button and all credentials are existing and matching, users will be redirected to the home page
  
 # Sign up 
+Unregistered users can sign up via a sign up form 
+ - In the sign up page, users will also be able to see a button that will allow user to sing in as a demo user instead 
  - If the users is on the sign up page, they will see a link 'Already have an account?' which will direct users back to the log in page 
  - Sign up form will ask to input a username, first name, last name, email, password and confirm password
  - Sign up validations: 
@@ -24,3 +26,7 @@ Signed in users will have access to app's functionalities
     5. Confirm password must match the password 
  - If on submit, our validations fail, our form will be re-rendered, displaying a <ul/> of the failed criteria
  - If sign up has been successful, a new user with filled in credentials will be created and users will be redirected to a home page  
+
+# Demo 
+If users do not have an account nor do they want to create an account, users can log in as a demo user. A demo user will have access to all the app's functionalities 
+ - We will have the option to sign as a demo user, in both the sign up page and the sign in page
