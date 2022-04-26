@@ -2,8 +2,7 @@
 ## Landing page 
 Prior to signing in, this will be the page users will see 
  - Users that aren't signed in will be able to see the landing page, which displays a log in form, and a button/link to the sign-in form/
- - Users that are not signed in will not have access to the features of the app (?) 
- - Alternatively, signed in users will have access to all the functionalities of the site 
+ - Users that are not signed in will not have access to the app
 
 ## Sign in 
 Signed in users will have access to app's functionalities 
@@ -99,7 +98,15 @@ If users do not have an account nor do they want to create an account, users can
 
 # Following / Photo Feed
 ## Follow Users (CREATE)
+ - As a signed in user, I will be able to follow other users
+ - Users will be able to follow someone, without that user having to follow them back 
 
 ## View Followers/Following (READ)
+ - As a signed in user, I can view the list of users that are following me
+ - As a signed in user, I can view a list of users I am following 
+ - As a signed in user, i am able to view the count of how many users I am following and how many followers I have, for every follow, the count increments 
 
 ## Unfollow Users (DELETE)
+ - As a signed in user, I will be able to unfollow users 
+ - As a signed in user, I can view a list of users I am following 
+ - As a signed in user, i am able to view the count of how many users I am following and how many followers I have, for every unfollow, the count decrements
