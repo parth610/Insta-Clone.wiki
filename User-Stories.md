@@ -85,7 +85,7 @@ If users do not have an account nor do they want to create an account, users can
 * As a logged in user, I want to be able to remove Comments I have posted by clicking a Delete button associated with the Comment, if I was the user to post the Comment.
     * When I'm on the `images/:id` page:
         * I can click "Delete" (under my Comment) to permanently delete a Comment I have posted.
-            * So that I can pretend I didn't actually say that.
+            * So that I can take back what I said.
 
 # Likes
 ## Post Likes (CREATE)
