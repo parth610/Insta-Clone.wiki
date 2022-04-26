@@ -91,7 +91,7 @@ If users do not have an account nor do they want to create an account, users can
 ## Post Likes (CREATE)
  - As a signed in user I will have access to post a like, if more users post likes, the like count for the post/comment will increment 
 ## View Likes (READ)
-
+ - If users are signed and have access to view another user' post, they will also be able to view the like count of others 
 ## Remove Likes (DELETE)
 
 # Following / Photo Feed
