@@ -1,4 +1,9 @@
 ## 1. User authentication 
+ * Users can sign up, log in, and log out.
+ * Users can use a demo log in to try the site.
+ * Users that are not logged in will not be able to access app
+ * Logged in users are directed to home photo feed 
+ * Logged out users are directed to a landing page
 
 ## 2. Post Images.
   * User can post(CREATE) images with caption.
