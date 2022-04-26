@@ -40,49 +40,49 @@ If users do not have an account nor do they want to create an account, users can
 
 ## View Images (READ)
 * As a logged in user, I want to be able to view a feed of recent Images posted.
-    * When I'm on the `/images` page:
+    * When I'm on the `/feed` page:
         * I can view a feed of the 20 most recent images posted.
             * So that my friends and I can see what we're up to and comment on each other's experiences.
 
 * As a logged in user, I want to be able to view a single Image and its associated Comments and Likes.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:id` page:
         * I can view the single Image, along with the Comments and Likes specific to that Image.
             * So that I can read users' thoughts on a given Image, add a Comment of my own, or share my appreciation with a Like.
 
 ## Edit Images (UPDATE)
 * As a logged in user, I want to be able to edit my Image captions by clicking an Edit button associated with the Image, if I was the user to upload the Image.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:id` page:
         * I can click "Edit" to make permanent changes to captions on Images I have posted.
             * So that I can fix any errors in my captions, or change my thoughts.
 
 ## Remove Images (DELETE)
 * As a logged in user, I want to be able to delete my Images by clicking a Delete button associated with the Image, if I was the user to upload the Image.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:id` page:
         * I can click "Delete" to permanently delete an Image I have posted.
             * So that if I posted the wrong Image, or if I no longer want to share that Image publicly, I can easily remove it from the app.
 
 # Comments
 ## Post Comments (CREATE)
 * As a logged in user, I want to be able to post Comments on Images.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:id` page:
         * I can enter and submit a Comment in a form under the Image
             * So that I can share my thoughts on the Image with other Users.
 
 ## View Comments (READ)
 * As a logged in user, I want to be able to view Comments on Images.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:id` page:
         * I can view Comments associated with that specific Image
             * So that I can know how my friends feel
 
 ## Edit Comments (UPDATE)
 * As a logged in user, I want to be able to edit Comments I have posted by clicking an Edit button associated with the Comment, if I was the user to post the Comment.
-    * When I'm on the `/images/:id` page:
+    * When I'm on the `/post/:post_id/comment/:comment_id` page:
         * I can click "Edit" (under my Comment) to make permanent changes to the Comment I have posted.
             * So that I can fix any typos I made when being a keyboard warrior.
 
 ## Remove Comments (DELETE)
 * As a logged in user, I want to be able to remove Comments I have posted by clicking a Delete button associated with the Comment, if I was the user to post the Comment.
-    * When I'm on the `images/:id` page:
+    * When I'm on the `/post/:post_id/comment/:comment_id` page:
         * I can click "Delete" (under my Comment) to permanently delete a Comment I have posted.
             * So that I can take back what I said.
 
