@@ -79,13 +79,13 @@ If users do not have an account nor do they want to create an account, users can
 * As a logged in user, I want to be able to edit Comments I have posted by clicking an Edit button associated with the Comment, if I was the user to post the Comment.
     * When I'm on the `/images/:id` page:
         * I can click "Edit" (under my Comment) to make permanent changes to the Comment I have posted.
-            * So that I can rephrase all those mean things I said about you.
+            * So that I can fix any typos I made when being a keyboard warrior.
 
 ## Remove Comments (DELETE)
 * As a logged in user, I want to be able to remove Comments I have posted by clicking a Delete button associated with the Comment, if I was the user to post the Comment.
     * When I'm on the `images/:id` page:
         * I can click "Delete" (under my Comment) to permanently delete a Comment I have posted.
-            * So that I can take back all those mean things I said about you.
+            * So that I can pretend I didn't actually say that.
 
 # Likes
 ## Post Likes (CREATE)
