@@ -64,6 +64,10 @@ If users do not have an account nor do they want to create an account, users can
 
 # Comments
 ## Post Comments (CREATE)
+* As a logged in user, I want to be able to post Comments on Images.
+    * When I'm on the `/images/:id` page:
+        * I can enter and submit a Comment in a form under the Image
+            * So that I can share my thoughts on the Image with other Users.
 
 ## View Comments (READ)
 
