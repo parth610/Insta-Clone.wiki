@@ -70,10 +70,22 @@ If users do not have an account nor do they want to create an account, users can
             * So that I can share my thoughts on the Image with other Users.
 
 ## View Comments (READ)
+* As a logged in user, I want to be able to view Comments on Images.
+    * When I'm on the `/images/:id` page:
+        * I can view Comments associated with that specific Image
+            * So that I can know how my friends feel
 
 ## Edit Comments (UPDATE)
+* As a logged in user, I want to be able to edit Comments I have posted by clicking an Edit button associated with the Comment, if I was the user to post the Comment.
+    * When I'm on the `/images/:id` page:
+        * I can click "Edit" (under my Comment) to make permanent changes to the Comment I have posted.
+            * So that I can rephrase all those mean things I said about you.
 
 ## Remove Comments (DELETE)
+* As a logged in user, I want to be able to remove Comments I have posted by clicking a Delete button associated with the Comment, if I was the user to post the Comment.
+    * When I'm on the `images/:id` page:
+        * I can click "Delete" (under my Comment) to permanently delete a Comment I have posted.
+            * So that I can take back all those mean things I said about you.
 
 # Likes
 ## Post Likes (CREATE)
