@@ -25,6 +25,13 @@ Unregistered users can sign up via a sign up form
   2. The credentials that are filled in are not valid/do not exist  
 * When users click on log-in button and all credentials are existing and matching, users will be redirected to the "/feed" page
 * As a signed in user I will have access to app's functionalities 
+* As a registered and unauthorized user, I want to be able to log in to my account on the app via a log in form.
+    * When I'm on the `/` page (Landing page):
+        * I can enter my username and password in a form
+            * So that I can easily access my information and the app's functionality
+    * When I enter invalid data on the log in form:
+        * I would like the app to inform me of the errors for each failed validation, and repopulate the form with my valid entries (except my password).
+            * So that I can try again without needing to refill forms I entered valid data into.
  
 ## Sign out
 * As a logged in user, I want to be able to log out via an easy to find log out button in the navigation bar.
