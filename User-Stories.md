@@ -4,18 +4,16 @@
  - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account
 
 ## Sign up 
-Unregistered users can sign up via a sign up form 
  - In the sign up page, users will also be able to see a button that will allow user to sing in as a demo user instead 
  - If the users is on the sign up page, they will see a link 'Already have an account?' which will direct users back to the log in page 
- - Sign up form will ask to input a username, first name, last name, email, password and confirm password
- - Sign up validations: 
-    1. A valid email will have to include '@' and '.com'
-    2. first name 
-    3. last name 
-    4. A password || len(password) > 8 (?) 
-    5. Confirm password must match the password 
- - If on submit, our validations fail, our form will be re-rendered, displaying a <ul/> of the failed criteria
- - If sign up has been successful, a new user with filled in credentials will be created and users will be redirected to a home page  
+* As an unregistered and unauthorized user, I want to be able to create an account for the app via a sign-up form.
+    * When I'm on the `/sign-up` page:
+        * I would like to be able to enter my email, first name, last name, a username, and a password of my choice (at least 8 characters) on a clearly laid out form.
+        * I would like the app to automatically log me into my account upon successful account creation, and be redirected to the `/feed` page.
+            * So that I can seamlessly access the app's functionality.
+    * When I enter invalid data on the sign-up form:
+        * I would like the app to inform me of the errors for each failed validation, and repopulate the form with my valid entries (except my password).
+            * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Log in 
 * As a registered and unauthorized user, I want to be able to log in to my account on the app via a log in form.
