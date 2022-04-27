@@ -17,7 +17,7 @@ Unregistered users can sign up via a sign up form
  - If on submit, our validations fail, our form will be re-rendered, displaying a <ul/> of the failed criteria
  - If sign up has been successful, a new user with filled in credentials will be created and users will be redirected to a home page  
 
-## Sign in 
+## Log in 
 * As a registered and unauthorized user, I want to be able to log in to my account on the app via a log in form.
     * When I'm on the `/` page (Landing page):
         * I can enter my username and password in a form
@@ -26,7 +26,7 @@ Unregistered users can sign up via a sign up form
         * I would like the app to inform me of the errors for each failed validation, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
  
-## Sign out
+## Log out
 * As a logged in user, I want to be able to log out via an easy to find log out button in the navigation bar.
     * While on any page of the app:
         * I can log out of my account and be redirected to the Landing page
