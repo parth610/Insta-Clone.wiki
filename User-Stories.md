@@ -29,8 +29,10 @@
             * So that I can easily log out to keep my information secure.
 
 ## Demo 
-If users do not have an account nor do they want to create an account, users can log in as a demo user. A demo user will have access to all the app's functionalities 
- - We will have the option to log in as a demo user on both the `/` (Landing) and `/sign-up` pages
+* As an unregistered and unauthorized user, I want to be able to access the app's functionalities without creating an account.
+    * While on the `/` or `/sign-up` pages:
+        * I can click a Demo button, be logged into a Demo User account, and be redirected to the `/feed` page
+            * So that I can quickly access the app's features and functionality without needing to stop and enter credentials.
 
 # Images
 ## Post Images (CREATE)
