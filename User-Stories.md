@@ -18,17 +18,10 @@ Unregistered users can sign up via a sign up form
  - If sign up has been successful, a new user with filled in credentials will be created and users will be redirected to a home page  
 
 ## Sign in 
-* The Sign in page will include a button/link that direct users to a sign up page, where our 'sign in as demo user' link will be as well 
-* The sign in field will ask to fill and authenticate the email and password 
-* Sign in validations: 
-  1. The input fields are left empty (when fields are empty the log-in button will be disabled)
-  2. The credentials that are filled in are not valid/do not exist  
-* When users click on log-in button and all credentials are existing and matching, users will be redirected to the "/feed" page
-* As a signed in user I will have access to app's functionalities 
 * As a registered and unauthorized user, I want to be able to log in to my account on the app via a log in form.
     * When I'm on the `/` page (Landing page):
         * I can enter my username and password in a form
-            * So that I can easily access my information and the app's functionality
+            * So that I can easily access my information and the app's functionality and be redirected to the `/feed` page.
     * When I enter invalid data on the log in form:
         * I would like the app to inform me of the errors for each failed validation, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
