@@ -30,7 +30,7 @@
 
 ## Demo 
 If users do not have an account nor do they want to create an account, users can log in as a demo user. A demo user will have access to all the app's functionalities 
- - We will have the option to sign as a demo user, in both the sign up page and the sign in page
+ - We will have the option to log in as a demo user on both the `/` (Landing) and `/sign-up` pages
 
 # Images
 ## Post Images (CREATE)
