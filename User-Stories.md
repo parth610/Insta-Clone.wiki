@@ -1,6 +1,6 @@
 # Users
 ## Landing page 
-* As an unregistered user, or a logged out user, I should be directed to the landing `/` page
+* As an unregistered user, or a logged out user, I should be directed to the Landing `/` page
  - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account, which will redirect me to the `/sign-up` page
 
 ## Sign up 
