@@ -3,6 +3,12 @@
 * As an unregistered user, or a logged out user, I should be directed to the Landing `/` page
  - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account, which will redirect me to the `/sign-up` page
 
+## Demo 
+* As an unregistered and unauthorized user, I want to be able to access the app's functionalities without creating an account.
+    * While on the `/` (Landing) or `/sign-up` pages:
+        * I can click a Demo button, be logged into a Demo User account, and be redirected to the `/feed` page
+            * So that I can quickly access the app's features and functionality without needing to stop and enter credentials.
+
 ## Sign up 
 * As an unregistered and unauthorized user, I want to be able to create an account for the app via a sign-up form.
     * When I'm on the `/sign-up` page:
@@ -28,11 +34,6 @@
         * I can log out of my account and be redirected to the Landing page
             * So that I can easily log out to keep my information secure.
 
-## Demo 
-* As an unregistered and unauthorized user, I want to be able to access the app's functionalities without creating an account.
-    * While on the `/` (Landing) or `/sign-up` pages:
-        * I can click a Demo button, be logged into a Demo User account, and be redirected to the `/feed` page
-            * So that I can quickly access the app's features and functionality without needing to stop and enter credentials.
 
 # Images
 ## Post Images (CREATE)
@@ -64,6 +65,7 @@
         * I can click "Delete" to permanently delete an Image I have posted.
             * So that if I posted the wrong Image, or if I no longer want to share that Image publicly, I can easily remove it from the app.
 
+
 # Comments
 ## Post Comments (CREATE)
 * As a logged in user, I want to be able to post Comments on Images.
@@ -89,6 +91,7 @@
         * I can click "Delete" (under my Comment) to permanently delete a Comment I have posted.
             * So that I can take back what I said.
 
+
 # Likes
 ## Post Likes (CREATE)
  - As a signed in user I will have access to post a like, if more users post likes, the like count for the post/comment will increment 
@@ -98,6 +101,7 @@
 ## Remove Likes (DELETE)
  - As a signed in user I will have access to remove a like, if users remove likes, the like count for the post/comment will decrement, as long as likes count > 0  
  - If a post is already liked, on another button click the existing color will be removed 
+
 
 # Following / Photo Feed
 ## Follow Users (CREATE)
