@@ -15,7 +15,7 @@
 
 ## Log in 
 * As a registered and unauthorized user, I want to be able to log in to my account on the app via a log in form.
-    * When I'm on the `/` page (Landing page):
+    * When I'm on the `/` (Landing) page:
         * I can enter my username and password in a form
             * So that I can easily access my information and the app's functionality and be redirected to the `/feed` page.
     * When I enter invalid data on the log in form:
@@ -30,7 +30,7 @@
 
 ## Demo 
 * As an unregistered and unauthorized user, I want to be able to access the app's functionalities without creating an account.
-    * While on the `/` or `/sign-up` pages:
+    * While on the `/` (Landing) or `/sign-up` pages:
         * I can click a Demo button, be logged into a Demo User account, and be redirected to the `/feed` page
             * So that I can quickly access the app's features and functionality without needing to stop and enter credentials.
 
