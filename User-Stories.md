@@ -3,15 +3,6 @@
 * As an unregistered user, or a logged out user, I should be directed to the landing page
  - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account
 
-## Sign in 
-* The Sign in page will include a button/link that direct users to a sign up page, where our 'sign in as demo user' link will be as well 
-* The sign in field will ask to fill and authenticate the email and password 
-* Sign in validations: 
-  1. The input fields are left empty (when fields are empty the log-in button will be disabled)
-  2. The credentials that are filled in are not valid/do not exist  
-* When users click on log-in button and all credentials are existing and matching, users will be redirected to the "/feed" page
-* As a signed in user I will have access to app's functionalities 
- 
 ## Sign up 
 Unregistered users can sign up via a sign up form 
  - In the sign up page, users will also be able to see a button that will allow user to sing in as a demo user instead 
@@ -25,6 +16,21 @@ Unregistered users can sign up via a sign up form
     5. Confirm password must match the password 
  - If on submit, our validations fail, our form will be re-rendered, displaying a <ul/> of the failed criteria
  - If sign up has been successful, a new user with filled in credentials will be created and users will be redirected to a home page  
+
+## Sign in 
+* The Sign in page will include a button/link that direct users to a sign up page, where our 'sign in as demo user' link will be as well 
+* The sign in field will ask to fill and authenticate the email and password 
+* Sign in validations: 
+  1. The input fields are left empty (when fields are empty the log-in button will be disabled)
+  2. The credentials that are filled in are not valid/do not exist  
+* When users click on log-in button and all credentials are existing and matching, users will be redirected to the "/feed" page
+* As a signed in user I will have access to app's functionalities 
+ 
+## Sign out
+* As a logged in user, I want to be able to log out via an easy to find log out button in the navigation bar.
+    * While on any page of the app:
+        * I can log out of my account and be redirected to the Landing page
+            * So that I can easily log out to keep my information secure.
 
 ## Demo 
 If users do not have an account nor do they want to create an account, users can log in as a demo user. A demo user will have access to all the app's functionalities 
