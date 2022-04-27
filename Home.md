@@ -4,4 +4,4 @@ Welcome to the Insta-Clone wiki!
 # [MVP Features](https://github.com/parth610/Insta-Clone/wiki/MVP-Features)
 # [Frontend Routes]()
 # [Overview]()
-# [User Stories]()
+# [User Stories](https://github.com/parth610/Insta-Clone/wiki/MVP-Features)
