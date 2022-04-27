@@ -1,11 +1,9 @@
 # Users
 ## Landing page 
-* As an unregistered user, or a logged out user, I should be directed to the landing page
- - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account
+* As an unregistered user, or a logged out user, I should be directed to the landing `/` page
+ - On the landing page I can view the login input fields with a login button, and a separate button to sign up if I do not currently have an account, which will redirect me to the `/sign-up` page
 
 ## Sign up 
- - In the sign up page, users will also be able to see a button that will allow user to sing in as a demo user instead 
- - If the users is on the sign up page, they will see a link 'Already have an account?' which will direct users back to the log in page 
 * As an unregistered and unauthorized user, I want to be able to create an account for the app via a sign-up form.
     * When I'm on the `/sign-up` page:
         * I would like to be able to enter my email, first name, last name, a username, and a password of my choice (at least 8 characters) on a clearly laid out form.
