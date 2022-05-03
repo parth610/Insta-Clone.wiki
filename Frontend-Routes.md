@@ -8,8 +8,8 @@ This is the page that will render the login form.
 If the "signup" button is selected, a component will render the signup form.
 (This page will only render when a user is not logged in)
 
-# Feed
-`/feed`
+# Home
+`/home`
 This is the page that will render all of the posts of the users that the signed in user follows.
 
 # Profile Page
